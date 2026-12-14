@@ -1,0 +1,5 @@
+* text=auto eol=lf
+
+# cmd.exe needs CRLF in batch files; stored as LF, checked out as CRLF
+*.cmd text eol=crlf
+*.bat text eol=crlf
